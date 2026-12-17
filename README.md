@@ -68,6 +68,7 @@ A definitive, credit-everyone guide to **Modern Warfare 3 (2011, IW5 engine) mod
 |--------|----------|--------|
 | US | **BLUS30838** | ✅ Confirmed (SerialStation DLC content IDs, RPCS3 threads, multiple NGU/ConsoleCrunch threads) |
 | EU | **BLES01428** | ✅ Confirmed (ps3-tools tested on hardware, NGU threads) |
+| EU | **BLES01431** | ✅ Confirmed (Erarnitox's SpecOps Mod Menu)
 | EU | **BLES01433** | ⚠️ Reported in NGU CFG-mod threads, less documented |
 | EU | BLES01443 | ❌ **Unverified** — could not confirm this ID exists for MW3 |
 
