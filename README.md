@@ -68,6 +68,7 @@ A definitive, credit-everyone guide to **Modern Warfare 3 (2011, IW5 engine) mod
 |--------|----------|--------|
 | US | **BLUS30838** | ✅ Confirmed (SerialStation DLC content IDs, RPCS3 threads, multiple NGU/ConsoleCrunch threads) |
 | EU | **BLES01428** | ✅ Confirmed (ps3-tools tested on hardware, NGU threads) |
+| EU | **BLES01431** | ✅ Confirmed (Erarnitox's SpecOps Mod Menu)
 | EU | **BLES01433** | ⚠️ Reported in NGU CFG-mod threads, less documented |
 | EU | BLES01443 | ❌ **Unverified** — could not confirm this ID exists for MW3 |
 
@@ -166,6 +167,7 @@ CabCon also published **MW3 GSC variable documentation** (data types and meaning
 | Simple SPRX (Special Ops) | **iTzzTrojan** (base: **DevOps**, offsets: **Mango_Knife**) | SPRX, DEX | Self/teammate godmode, unlimited ammo, rapid fire, all perks, visions, Spec Ops recovery (level 50, max kills, waves…), teleports. Open: SELECT. EBOOT.BIN → `/dev_hdd0/game/BLUS30838/USRDIR/`, `SpecialOps.sprx` → `/dev_hdd0/tmp/` | [ConsoleCrunch thread](https://consolecrunch.com/threads/mod-menu-special-ops-sprx-dex.21772/) — Mega download (status unknown) |
 | Spec Ops Mod Menu + ESP | **Nexus** (Se7enSins verified seller) | Premium menu | God Mode, No Clip, UFO, unlimited sprint, speed/jump presets, save/load position, unlimited ammo, no recoil, kill-all-enemies, disable AI spawns, gravity/game-speed/FOV, fullbright, **Survival money** ($1k/$10k/$100k), squad controls, full **enemy ESP** (boxes, health bars, names, snaplines, radar, threat warnings). Offline/private use only | [Se7enSins release thread](https://www.se7ensins.com/forums/threads/mw3-spec-ops-mod-menu-cheats-esp-release.1932255/) (login-gated) |
 | MW3 Spec Ops SPRX (1.24) | — | SPRX | Simple 1.24 Spec Ops menu | YouTube mirror — download via sh.st (dead) |
+| Spec Ops Mod (1.24) | Erarnitox | SELF Mod | Aimbot, ESP, Godmode, better Sentries | Open Source: (GitHub Repo)(https://github.com/Erarnitox/mw3-specops-mod)
 
 ---
 
@@ -185,6 +187,7 @@ The only public MW3 PS3 menu sources found:
 1. **[jordywastaken/MW3-Invasion](https://github.com/jordywastaken/MW3-Invasion)** — C++, SPRX modifying the SP executable. Server-side (host) menu; updated Aug 2023.
 2. **[GuillaumeMrNiato/PS3-MW3-SpecOps-ModMenu](https://github.com/GuillaumeMrNiato/PS3-MW3-SpecOps-ModMenu)** — Survival-mode mod menu, Visual Studio solution.
 3. **[mcabcon/IW5-EnCoReV16](https://github.com/mcabcon/IW5-EnCoReV16)** — GSC multiplayer menu source (needs Infinity Loader to inject on PS3).
+4. **[Erarnitox/mw3-specops-mod]** — SELF Patch based Spec Ops Mod (Menu) with all your favourite tools: Aimbot, ESP, Rapidfire and some more.
 
 Related tooling with MW3 relevance:
 - **primetime43/CoD-FF-Tools** — the FF editor used for the WaW/MW2 guides. Repo title covers **CoD4, WaW, MW2 only**; one 2025 commit message claims "Supported multiple game versions and platforms (COD4, WAW, MW2, BO1, MW3, BO2)" — MW3 support is **unverified**, and since MW3 PS3 patches are RSA-signed, an FF editor is of limited use for MW3 regardless. https://github.com/primetime43/CoD-FF-Tools
