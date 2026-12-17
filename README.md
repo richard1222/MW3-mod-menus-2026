@@ -4,7 +4,7 @@
 
 ## Join Our Discord
 
-- **Discord:** unosdopplegange
+- **Discord:** unosdoppleganger
 - **Discord server:** https://discord.gg/MDcaC5nPuA
 
 A definitive, credit-everyone guide to **Modern Warfare 3 (2011, IW5 engine) mod menus on the PlayStation 3** — patch compatibility, CFW/HEN support, install paths, download links, and how they were built.
