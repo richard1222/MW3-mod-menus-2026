@@ -1,0 +1,5 @@
+# Local/editor junk
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
